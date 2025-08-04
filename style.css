@@ -1,0 +1,90 @@
+/* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #ffdee9, #b5fffc);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+}
+.name {
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+.name span {
+  color: #ffe600;
+}
+.tagline {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  font-weight: 300;
+}
+
+/* Section Titles */
+h2 {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 2.2rem;
+  color: #444;
+}
+
+/* About Section */
+.about {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Projects Section */
+.projects {
+  padding: 20px;
+}
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.project {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s ease;
+}
+.project:hover {
+  transform: translateY(-5px);
+}
+.project h3 {
+  color: #ff4f81;
+}
+
+/* Contact Section */
+.contact {
+  text-align: center;
+  padding: 30px;
+  background: #fff5f7;
+}
+.contact a {
+  color: #ff4f81;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  background: #ff4f81;
+  color: white;
+}
